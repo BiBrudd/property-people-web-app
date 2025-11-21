@@ -81,4 +81,20 @@ export const mockProviders: Provider[] = [
     yearsExperience: 20,
     completedJobs: 412,
   },
+  {
+    id: '6',
+    name: 'Ultra Elite Construction',
+    rating: 5.0,
+    coverage_areas: ['Indianapolis, IN', 'Carmel, IN', 'Fishers, IN', 'Noblesville, IN'],
+    skills: ['General Contracting', 'Home Renovation', 'Kitchen Remodeling', 'Bathroom Remodeling', 'Custom Builds'],
+    profileImage: 'https://i.pravatar.cc/150?img=52',
+    portfolioImages: [
+      'https://ultraelitegroup.com/wp-content/uploads/2024/01/Central-Finals-Listing-Photos-2802-HDR.jpg',
+      'https://ultraelitegroup.com/wp-content/uploads/2024/01/Central-Finals-Listing-Photos-2822-HDR.jpg',
+      'https://ultraelitegroup.com/wp-content/uploads/2024/01/Central-Finals-Listing-Photos-2837-HDR.jpg',
+    ],
+    description: 'Licensed and insured general contractor specializing in high-end home renovations and custom builds. Award-winning craftsmanship with attention to every detail.',
+    yearsExperience: 18,
+    completedJobs: 287,
+  },
 ];
